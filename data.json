@@ -1,24 +1,25 @@
 {
-  "generated_at": "2026-12-03 16:47:12",
-  "weekly_hint": "今晚為全週夜盤成交量最高時段，建議優先評估週五選因應",
+  "generated_at": "2026-12-04 23:43:47",
+  "weekly_hint": "今日為週五選結算日，盤中以了結/調整既有部位為主",
   "put_call_ratio": {
     "status": "ok",
-    "date": "20261202",
-    "oi_ratio": 57.11,
-    "vol_ratio": 97.32,
-    "bias": "bullish",
-    "note": "偏樂觀（買權未平倉相對偏多）"
+    "date": "20261203",
+    "oi_ratio": 71.83,
+    "vol_ratio": 120.91,
+    "bias": "neutral",
+    "note": "中性，無明顯籌碼傾向"
   },
   "institutional": {
-    "status": "ok",
-    "date": "20261202",
-    "call_net": -4811.0,
-    "put_net": -1946.0,
-    "bias": "neutral",
-    "note": "三大法人籌碼方向不明確"
-  },
-  "large_traders": {
     "status": "error",
     "message": "Expecting value: line 1 column 1 (char 0)"
+  },
+  "large_traders": {
+    "status": "ok",
+    "date": "20261203",
+    "call_skew": -54237.0,
+    "put_skew": 14513.0,
+    "bias": "bearish",
+    "note": "十大交易人籌碼偏空",
+    "coverage_note": "此數字加總臺指選擇權所有到期別（週選+月選），非單獨本週選"
   }
 }
