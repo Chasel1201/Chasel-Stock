@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22 22:50:35",
-  "weekly_hint": "本週週三選即將到期，適合作為主力收租/調節部位",
+  "generated_at": "2026-12-23 22:41:49",
+  "weekly_hint": "今日為週三選結算日，收盤後可轉往下週週三選，留意今晚夜盤是否需加開週五選",
   "put_call_ratio": {
     "status": "ok",
-    "date": "20261221",
-    "oi_ratio": 56.04,
-    "vol_ratio": 90.04,
+    "date": "20261222",
+    "oi_ratio": 61.35,
+    "vol_ratio": 85.16,
     "bias": "bullish",
     "note": "偏樂觀（買權未平倉相對偏多）"
   },
   "institutional": {
     "status": "ok",
-    "date": "20261221",
-    "call_net": -2929.0,
-    "put_net": -6184.0,
+    "date": "20261222",
+    "call_net": -6744.0,
+    "put_net": -6386.0,
     "bias": "neutral",
     "note": "三大法人籌碼方向不明確"
   },
   "large_traders": {
     "status": "ok",
-    "date": "20261221",
-    "call_skew": -59039.0,
-    "put_skew": 15607.0,
+    "date": "20261222",
+    "call_skew": -62241.0,
+    "put_skew": 16479.0,
     "bias": "bearish",
     "note": "十大交易人籌碼偏空",
     "coverage_note": "此數字加總臺指選擇權所有到期別（週選+月選），非單獨本週選"
