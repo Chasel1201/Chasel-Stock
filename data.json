@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-30 22:55:26",
-  "weekly_hint": "今日為週三選結算日，收盤後可轉往下週週三選，留意今晚夜盤是否需加開週五選",
+  "generated_at": "2026-12-31 23:07:28",
+  "weekly_hint": "今晚為全週夜盤成交量最高時段，建議優先評估週五選因應",
   "put_call_ratio": {
     "status": "ok",
-    "date": "20261229",
-    "oi_ratio": 63.76,
-    "vol_ratio": 130.06,
+    "date": "20261230",
+    "oi_ratio": 45.84,
+    "vol_ratio": 73.16,
     "bias": "bullish",
     "note": "偏樂觀（買權未平倉相對偏多）"
   },
   "institutional": {
     "status": "ok",
-    "date": "20261229",
-    "call_net": -8197.0,
-    "put_net": -5438.0,
-    "bias": "neutral",
-    "note": "三大法人籌碼方向不明確"
+    "date": "20261230",
+    "call_net": -2899.0,
+    "put_net": 1799.0,
+    "bias": "bearish",
+    "note": "三大法人籌碼偏空方"
   },
   "large_traders": {
     "status": "ok",
-    "date": "20261229",
-    "call_skew": -62000.0,
-    "put_skew": 9328.0,
-    "bias": "bearish",
-    "note": "十大交易人籌碼偏空",
+    "date": "20261230",
+    "call_skew": -32001.0,
+    "put_skew": -2972.0,
+    "bias": "neutral",
+    "note": "十大交易人籌碼方向不明確",
     "coverage_note": "此數字加總臺指選擇權所有到期別（週選+月選），非單獨本週選"
   }
 }
